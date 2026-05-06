@@ -1,0 +1,6 @@
+node_modules/
+.env
+# data/*.xlsx
+# attachments/*.pdf
+# templates/cold-email.txt
+

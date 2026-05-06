@@ -1,0 +1,36 @@
+Hi {{name}},
+
+I hope this finds you well. I'm Geetansh Khurana, a Backend / Full Stack Developer / AI with around 2 years of professional experience working across both SaaS platforms and product engineering, and I'm reaching out to explore any open roles at {{company_name}}.
+
+What makes my profile a bit different is that I've had the opportunity to work on both ends - building a scalable multi-tenant SaaS product from the ground up, as well as developing AI-powered application systems that are closer to core product engineering.
+
+Key highlights:
+- SaaS Platform: Built a multi-tenant HRMS SaaS serving 1000+ users with attendance, payroll, RBAC, and microservices architecture; automated workflows reduced manual effort by 40%
+- Product Engineering: Developed an AI-powered full-stack app builder using LLM pipelines, parallel processing (25-30% faster), and real-time Socket.IO orchestration
+- Mobile: Geo-fenced React Native attendance tracking with 95% detection accuracy
+- Systems: Strong foundation in system design, distributed systems, API optimization, and performance tuning
+
+Core Stack:
+Backend: Node.js, Express.js, Python, NestJS, Microservices, RESTful APIs
+Frontend: React.js, Next.js, Redux, Tailwind CSS, ChakraUI, ContextApi
+Mobile: React Native
+Databases: MongoDB, MySQL, Redis
+Cloud & DevOps: AWS S3, Docker, CI/CD
+Auth: JWT, OAuth 2.0, RBAC, SSO, Multi-tenancy
+Queues: BullMQ, Redis Queues
+AI: LLM Applications, Prompt Engineering, Multi-Agent Systems
+Testing: Playwright, API and Automation Testing
+
+I'm also a strong problem solver - 1000+ DSA problems on LeetCode/GFG with a peak contest rating of 1800.
+
+I'm an immediate joiner and open to Software Developer, Full Stack Developer, or Backend Engineer roles across SaaS, product, or any engineering-first environment.
+
+Would love to explore if there's a suitable opening at {{company_name}}. Happy to connect!
+
+Resume attached for your reference. Thank you for your time!
+
+Best regards,
+Geetansh Khurana
++91-7056800894
+geetanshkhurana2@gmail.com
+Linkedin: {{linkedin_url}}

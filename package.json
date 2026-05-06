@@ -1,0 +1,21 @@
+{
+  "name": "outreach",
+  "version": "1.0.0",
+  "description": "Simple Node.js cold outreach mailer with spreadsheet tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "init": "node src/index.js init",
+    "start": "node src/index.js send",
+    "dry-run": "node src/index.js send --dry-run",
+    "live": "node src/index.js send --live"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.2.1",
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.7",
+    "xlsx": "^0.18.5"
+  }
+}
